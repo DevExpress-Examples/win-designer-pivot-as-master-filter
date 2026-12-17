@@ -204,7 +204,7 @@
     <None Include="Resources\ClearMasterFilter.svg" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="nwind.mdb">
+    <Content Include="nwind.db">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
     <Content Include="PivotMasterFilter.xml">
@@ -219,4 +219,9 @@
   <Target Name="AfterBuild">
   </Target>
   -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite">
+      <Version>10.0.16</Version>
+    </PackageReference>
+  </ItemGroup>
 </Project>
